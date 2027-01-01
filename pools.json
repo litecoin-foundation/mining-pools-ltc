@@ -782,5 +782,12 @@
     "addresses": [],
     "tags": ["/mkpool.com/"],
     "link": "https://mkpool.com/"
+  },
+  {
+    "id": 111,
+    "name": "AUSMiningPool",
+    "addresses": ["LeeCxdWkfiZKBRFCBKHqN8otyiCrGTJipJ"],
+    "tags": ["AUSMiningPool"],
+    "link": "https://ausminingpool.com"
   }
 ]
